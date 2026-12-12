@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwick — The Lantern Maze</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="shell">
+  <header id="topbar">
+    <div id="brand"><span id="flame" aria-hidden="true"></span><div><h1>EMBERWICK</h1><p>The Lantern Maze</p></div></div>
+    <nav id="toolbar" aria-label="Game controls">
+      <button id="btn-new" type="button">↻ New maze</button>
+      <button id="btn-pause" type="button">❚❚ Pause</button>
+      <button id="btn-sound" type="button">♪ Sound on</button>
+      <button id="btn-help" type="button">? How to play</button>
+    </nav>
+  </header>
+  <section id="stage">
+    <canvas id="game" width="1240" height="668" tabindex="0" aria-label="Emberwick maze game canvas. Use arrow keys or WASD to move."></canvas>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <h2 id="overlay-title">How to play</h2>
+        <div id="overlay-body"></div>
+        <button id="overlay-close" type="button">Back to the maze</button>
+      </div>
+    </div>
+  </section>
+  <footer id="hintbar">
+    <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> move</span>
+    <span>🖱 Click a corridor to walk there · click the map to ping</span>
+    <span><kbd>F</kbd> flare lantern (12% oil) · <kbd>Shift</kbd> hurry · <kbd>R</kbd> restart · <kbd>P</kbd> pause · <kbd>M</kbd> mute</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
